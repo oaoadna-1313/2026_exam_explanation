@@ -16,13 +16,15 @@
 
 | 項次 | 學年度 | 年級學期 | 段考別 | 英文標準檔名 | 總題數 | 試卷重點與向度 | 線上互動詳解連結 |
 | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :--- |
-| **0** | **全站總覽** | **全系列** | **總目錄** | `index.html` | 2 份大卷 | 總目錄導覽首頁、即時搜尋、左右開弓指南 | [🔗 點此進入首頁](https://oaoadna-1313.github.io/2026_exam_explanation/) |
+| **0** | **全站總覽** | **全系列** | **總目錄** | `index.html` | 3 份大卷 | 總目錄導覽首頁、即時搜尋、左右開弓指南 | [🔗 點此進入首頁](https://oaoadna-1313.github.io/2026_exam_explanation/) |
 | **1** | 114學年度 | 七年級下學期 | 第三次段考 | `exam-explanation-7-2-3.html` | 57 題 | 國字注音 18 題、古詩默書 2 題、成語 5 題、單題 23 題、閱讀題組 9 題 | [🔗 點此進入詳解](https://oaoadna-1313.github.io/2026_exam_explanation/exam-explanation-7-2-3.html) |
 | **2** | 115學年度 | 八年級上學期 | 第一次段考 | `exam-explanation-8-1-1.html` | 62 題 | 國字注音 20 題、詩意配合 4 題、成語 5 題、單題 23 題、閱讀題組 10 題 | [🔗 點此進入詳解](https://oaoadna-1313.github.io/2026_exam_explanation/exam-explanation-8-1-1.html) |
+| **3** | 115學年度 | 八年級上學期 | 第二次段考 | `exam-explanation-8-1-2.html` | 60 題 | 國字注音 20 題、愛蓮說默寫 5 格、成語 5 題、單題 22 題、閱讀題組 8 題 | [🔗 點此進入詳解](https://oaoadna-1313.github.io/2026_exam_explanation/exam-explanation-8-1-2.html) |
 
 > 💡 **簡短跳轉網址 (Short URLs)**：
 > - 七下段三：[`exam-7-2-3.html`](https://oaoadna-1313.github.io/2026_exam_explanation/exam-7-2-3.html)
 > - 八上段一：[`exam-8-1-1.html`](https://oaoadna-1313.github.io/2026_exam_explanation/exam-8-1-1.html)
+> - 八上段二：[`exam-8-1-2.html`](https://oaoadna-1313.github.io/2026_exam_explanation/exam-8-1-2.html)
 
 ---
 
